@@ -11,6 +11,16 @@
 
 ---
 
+## Dashboard Preview
+
+<p align="center">
+  <img src="docs/images/hooktab-dashboard.webp" alt="HookTab dark-mode new tab dashboard with search, quick links, weather and bookmark import" width="100%">
+</p>
+
+*AI-edited preview of the actual HookTab dashboard with anonymized sample shortcuts.*
+
+---
+
 ## Features at a Glance
 
 * **Multiple Pages (Work, Personal, Projects)**: Create dedicated workspaces for *Work*, *Personal*, *Projects*, or custom clients. Switch between them instantly with single-click page pills.

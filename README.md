@@ -17,7 +17,7 @@
   <img src="docs/images/hooktab-dashboard.webp" alt="HookTab dark-mode new tab dashboard with search, quick links, weather and bookmark import" width="100%">
 </p>
 
-*AI-edited preview of the actual HookTab dashboard with anonymized sample shortcuts.*
+* preview of the actual HookTab dashboard with anonymized sample shortcuts.*
 
 ---
 
